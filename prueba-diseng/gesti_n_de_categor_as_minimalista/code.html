@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=JetBrains+Mono:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#1a1c1c","tertiary-fixed-dim":"#cbc6bd","secondary-fixed":"#e1e0ff","surface-container-low":"#f3f3f3","surface-tint":"#5f5e61","inverse-surface":"#2f3131","on-error":"#ffffff","surface-dim":"#dadada","surface-container-lowest":"#ffffff","on-tertiary-fixed-variant":"#494640","on-surface-variant":"#47464b","on-secondary-container":"#fffbff","inverse-on-surface":"#f0f1f1","on-primary-fixed-variant":"#47464a","surface-bright":"#f9f9f9","on-tertiary":"#ffffff","error":"#ba1a1a","on-primary-fixed":"#1b1b1e","surface-container-highest":"#e2e2e2","on-tertiary-container":"#88837c","surface-container":"#eeeeee","secondary-fixed-dim":"#c0c1ff","on-primary-container":"#858387","on-primary":"#ffffff","tertiary":"#000000","background":"#f9f9f9","on-secondary-fixed-variant":"#2f2ebe","primary":"#000000","surface-variant":"#e2e2e2","outline-variant":"#c8c5cb","surface-container-high":"#e8e8e8","secondary-container":"#6063ee","on-error-container":"#93000a","primary-fixed-dim":"#c8c5ca","error-container":"#ffdad6","primary-container":"#1b1b1e","tertiary-container":"#1d1b16","secondary":"#4648d4","on-tertiary-fixed":"#1d1b16","outline":"#77767b","surface":"#f9f9f9","on-background":"#1a1c1c","on-secondary-fixed":"#07006c","tertiary-fixed":"#e8e2d9","inverse-primary":"#c8c5ca","primary-fixed":"#e4e1e6","on-secondary":"#ffffff"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-sm":"0.5rem","margin-mobile":"1.25rem","margin":"3rem","space-lg":"1.5rem","space-xs":"0.25rem","space-md":"1rem","gutter":"1.5rem","gutter-mobile":"1rem","space-xl":"2.5rem"},"fontFamily":{"body-lg":["Geist"],"headline-lg":["Geist"],"label-code":["JetBrains Mono"],"display-hero":["Geist"],"body-md":["Geist"],"body-sm":["Geist"],"label-caps":["Geist"],"headline-sm":["Geist"],"headline-lg-mobile":["Geist"],"headline-md":["Geist"]},"fontSize":{"body-lg":["1rem",{"lineHeight":"1.625rem","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-lg":["2.25rem",{"lineHeight":"2.75rem","letterSpacing":"-0.025em","fontWeight":"600"}],"label-code":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.02em","fontWeight":"500"}],"display-hero":["3.5rem",{"lineHeight":"4rem","letterSpacing":"-0.035em","fontWeight":"600"}],"body-md":["0.875rem",{"lineHeight":"1.5rem","letterSpacing":"-0.005em","fontWeight":"400"}],"body-sm":["0.8125rem",{"lineHeight":"1.25rem","letterSpacing":"0em","fontWeight":"400"}],"label-caps":["0.6875rem",{"lineHeight":"1rem","letterSpacing":"0.06em","fontWeight":"600"}],"headline-sm":["1.125rem",{"lineHeight":"1.625rem","letterSpacing":"-0.015em","fontWeight":"500"}],"headline-lg-mobile":["1.75rem",{"lineHeight":"2.25rem","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["1.5rem",{"lineHeight":"2rem","letterSpacing":"-0.02em","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between pt-6 pb-6"><div class="flex flex-col gap-8"><div class="px-6 flex items-center gap-3"><div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">layers</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">Overskull</span><span class="font-label-caps text-label-caps uppercase text-on-surface-variant tracking-wider mt-1">Store Ops</span></div></div><div class="px-3"><div class="px-3 mb-2 font-label-caps text-label-caps uppercase text-on-surface-variant tracking-wider">Gestión Principal</div><nav class="flex flex-col gap-1" data-active-classes="bg-surface-container text-on-surface font-medium"><a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[18px]">grid_view</span><span>Dashboard</span></a><a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="productos" href="#"><span class="material-symbols-outlined text-[18px]">inventory_2</span><span>Productos</span></a><a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="categorias" href="#"><span class="material-symbols-outlined text-[18px]">category</span><span>Categorías</span></a></nav></div></div><div class="px-3 flex flex-col gap-4"><div class="px-3"><div class="mb-2 font-label-caps text-label-caps uppercase text-on-surface-variant tracking-wider">Desarrollo & Ops</div><div class="flex flex-col gap-1"><a class="flex items-center justify-between px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="api-docs" href="#"><span>API Docs</span><span class="font-label-code text-label-code text-on-surface-variant bg-surface-container px-1.5 py-0.5 rounded">v1.0</span></a><a class="flex items-center justify-between px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="telemetria" href="#"><span>Telemetría</span><span class="material-symbols-outlined text-[15px] text-on-surface-variant">monitoring</span></a></div></div><div class="mx-3 pt-3 flex items-center justify-between"><div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span><span class="font-label-code text-label-code text-on-surface-variant">Laravel 11 + Vue</span></div><span class="font-label-code text-label-code text-on-surface-variant">prod-eu</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-8"><div class="flex items-center gap-4"><div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant"><span>Studio</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="text-on-surface font-medium">Store Operations</span></div><div class="h-4 w-px bg-surface-variant mx-2"></div><div class="flex items-center gap-2 px-2.5 py-1 rounded bg-surface-container-low"><span class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></span><span class="font-label-code text-label-code text-on-surface-variant">API Online v1.0</span></div></div><div class="flex items-center gap-4"><button class="flex items-center gap-3 px-3 py-1.5 rounded bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors font-body-sm text-body-sm" type="button"><span class="material-symbols-outlined text-[16px]">search</span><span>Buscar productos, colecciones...</span><kbd class="font-label-code text-label-code bg-surface-container-highest px-1.5 py-0.5 rounded text-on-surface-variant">⌘K</kbd></button><div class="h-5 w-px bg-surface-variant"></div><div class="flex items-center gap-3"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface min-h-screen w-full px-8 pb-12"><div class="flex flex-col w-full">
+<!-- Top Command Strip -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Catálogo / Taxonomía</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-code text-label-code text-secondary font-medium">5 Categorías Activas</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Categorías</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+        Organiza las colecciones y taxonomía de prendas. Estructura el catálogo para la sincronización con el storefront y canales B2B.
+      </p>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-3">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[17px] text-outline">search</span>
+<input class="h-9 pl-9 pr-3 rounded bg-surface-container-lowest text-on-surface font-body-sm text-body-sm placeholder:text-outline-variant shadow-sm focus:outline-none focus:ring-1 focus:ring-secondary w-56 transition-all" id="category-search" placeholder="Filtrar colección..." type="text"/>
+</div>
+<button class="h-9 px-4 rounded bg-primary hover:bg-surface-variant text-on-primary hover:text-on-surface transition-all flex items-center gap-2 font-body-sm text-body-sm shadow-sm active:scale-[0.99]" id="btn-open-modal" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Nueva Categoría</span>
+</button>
+</div>
+</div>
+<!-- Key Metrics Bar -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+<div class="p-5 bg-surface-container-lowest rounded-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase">Total Items</span>
+<span class="material-symbols-outlined text-[18px] text-outline-variant">inventory_2</span>
+</div>
+<div class="mt-4 flex items-baseline gap-2">
+<span class="font-headline-md text-headline-md text-on-surface">87</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">SKUs mapeados</span>
+</div>
+</div>
+<div class="p-5 bg-surface-container-lowest rounded-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase">Stock Consolidado</span>
+<span class="material-symbols-outlined text-[18px] text-outline-variant">warehouse</span>
+</div>
+<div class="mt-4 flex items-baseline gap-2">
+<span class="font-headline-md text-headline-md text-on-surface">1,420</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">unidades físicas</span>
+</div>
+</div>
+<div class="p-5 bg-surface-container-lowest rounded-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase">Rotación Promedio</span>
+<span class="material-symbols-outlined text-[18px] text-outline-variant">speed</span>
+</div>
+<div class="mt-4 flex items-baseline gap-2">
+<span class="font-headline-md text-headline-md text-on-surface">94.2%</span>
+<span class="font-label-code text-label-code text-[#22C55E] flex items-center">+4.1%</span>
+</div>
+</div>
+<div class="p-5 bg-surface-container-lowest rounded-lg shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="font-label-caps text-label-caps uppercase">Estado de Catálogo</span>
+<span class="material-symbols-outlined text-[18px] text-outline-variant">check_circle</span>
+</div>
+<div class="mt-4 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#22C55E]"></span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Sincronizado</span>
+<span class="font-label-code text-label-code text-on-surface-variant ml-auto">100% OK</span>
+</div>
+</div>
+</div>
+<!-- Primary Taxonomy Workspace (Modern Bento / Card Layout) -->
+<div class="flex flex-col gap-3">
+<!-- Category Card 1 -->
+<div class="category-item bg-surface-container-lowest hover:bg-surface-bright rounded-lg shadow-sm transition-all p-6 group flex flex-col lg:flex-row lg:items-center justify-between gap-6" data-name="camisetas tops">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-[22px]">dry_cleaning</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-3 flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Camisetas & Tops</h3>
+<span class="font-label-code text-label-code px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant">/camisetas-tops</span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-low">
+<span class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Activa</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-1">
+            Básicos de alto gramaje 280gsm, cortes boxy fit y camisetas gráficas oversized de temporada.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-8 pt-4 lg:pt-0 border-t border-surface-container lg:border-t-0 shrink-0">
+<div class="flex items-center gap-8">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">32</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Productos</span>
+</div>
+<div class="w-px h-8 bg-surface-container"></div>
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">520</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Stock Total</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Editar taxonomía" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Ver catálogo" type="button">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-error-container/40 flex items-center justify-center text-outline-variant hover:text-error transition-colors" onclick="triggerDeleteWarning('Camisetas & Tops', 32)" title="Eliminar categoría" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Category Card 2 -->
+<div class="category-item bg-surface-container-lowest hover:bg-surface-bright rounded-lg shadow-sm transition-all p-6 group flex flex-col lg:flex-row lg:items-center justify-between gap-6" data-name="hoodies crewnecks">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-[22px]">checkroom</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-3 flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Hoodies & Crewnecks</h3>
+<span class="font-label-code text-label-code px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant">/hoodies-crewnecks</span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-low">
+<span class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Activa</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-1">
+            Sudaderas con felpa francesa pesada 450gsm, bordados tonales y acabados con ribete reforzado.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-8 pt-4 lg:pt-0 border-t border-surface-container lg:border-t-0 shrink-0">
+<div class="flex items-center gap-8">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">24</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Productos</span>
+</div>
+<div class="w-px h-8 bg-surface-container"></div>
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">480</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Stock Total</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Editar taxonomía" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Ver catálogo" type="button">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-error-container/40 flex items-center justify-center text-outline-variant hover:text-error transition-colors" onclick="triggerDeleteWarning('Hoodies & Crewnecks', 24)" title="Eliminar categoría" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Category Card 3 -->
+<div class="category-item bg-surface-container-lowest hover:bg-surface-bright rounded-lg shadow-sm transition-all p-6 group flex flex-col lg:flex-row lg:items-center justify-between gap-6" data-name="pantalones cargo">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-[22px]">apparel</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-3 flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Pantalones Cargo</h3>
+<span class="font-label-code text-label-code px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant">/pantalones-cargo</span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-low">
+<span class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Activa</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-1">
+            Pantalones técnicos ripstop, siluetas parachute y bermudas multi-bolsillo funcionales.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-8 pt-4 lg:pt-0 border-t border-surface-container lg:border-t-0 shrink-0">
+<div class="flex items-center gap-8">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">15</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Productos</span>
+</div>
+<div class="w-px h-8 bg-surface-container"></div>
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">180</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Stock Total</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Editar taxonomía" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Ver catálogo" type="button">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-error-container/40 flex items-center justify-center text-outline-variant hover:text-error transition-colors" onclick="triggerDeleteWarning('Pantalones Cargo', 15)" title="Eliminar categoría" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Category Card 4 -->
+<div class="category-item bg-surface-container-lowest hover:bg-surface-bright rounded-lg shadow-sm transition-all p-6 group flex flex-col lg:flex-row lg:items-center justify-between gap-6" data-name="gorras accesorios">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-3 flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Gorras & Accesorios</h3>
+<span class="font-label-code text-label-code px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant">/gorras-accesorios</span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-low">
+<span class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Activa</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-1">
+            Gorras 5-panel, beanies de punto grueso, tote bags de lona y calcetines jacquard.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-8 pt-4 lg:pt-0 border-t border-surface-container lg:border-t-0 shrink-0">
+<div class="flex items-center gap-8">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">8</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Productos</span>
+</div>
+<div class="w-px h-8 bg-surface-container"></div>
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">100</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Stock Total</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Editar taxonomía" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Ver catálogo" type="button">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-error-container/40 flex items-center justify-center text-outline-variant hover:text-error transition-colors" onclick="triggerDeleteWarning('Gorras & Accesorios', 8)" title="Eliminar categoría" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Category Card 5 -->
+<div class="category-item bg-surface-container-lowest hover:bg-surface-bright rounded-lg shadow-sm transition-all p-6 group flex flex-col lg:flex-row lg:items-center justify-between gap-6" data-name="ediciones limitadas drop 01">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low flex items-center justify-center shrink-0 text-on-surface">
+<span class="material-symbols-outlined text-[22px]">star</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-3 flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Ediciones Limitadas (Drop 01)</h3>
+<span class="font-label-code text-label-code px-2 py-0.5 rounded bg-surface-container-low text-on-surface-variant">/drop-01-ltd</span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-low">
+<span class="w-1.5 h-1.5 rounded-full bg-[#22C55E]"></span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Activa</span>
+</div>
+<span class="font-label-code text-label-code px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed-variant">Capsule</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 line-clamp-1">
+            Prendas numeradas a mano con certificado NFC incorporado. Tirada cerrada no reproducible.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-8 pt-4 lg:pt-0 border-t border-surface-container lg:border-t-0 shrink-0">
+<div class="flex items-center gap-8">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">8</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Productos</span>
+</div>
+<div class="w-px h-8 bg-surface-container"></div>
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-medium leading-none">140</span>
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mt-1">Stock Total</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Editar taxonomía" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Ver catálogo" type="button">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+<button class="w-8 h-8 rounded hover:bg-error-container/40 flex items-center justify-center text-outline-variant hover:text-error transition-colors" onclick="triggerDeleteWarning('Ediciones Limitadas (Drop 01)', 8)" title="Eliminar categoría" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Validation & Operational Safety Callout -->
+<div class="mt-8 p-4 rounded-lg bg-surface-container-low flex items-start sm:items-center gap-3.5">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant shrink-0 mt-0.5 sm:mt-0">shield_lock</span>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between w-full gap-2">
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-on-surface font-medium">Protocolo de seguridad:</strong> Las categorías con productos asociados no pueden eliminarse sin reasignar su stock previamente en el módulo de inventario.
+      </span>
+<a class="font-label-code text-label-code text-secondary hover:underline shrink-0 flex items-center gap-1" href="#">
+<span>Guía de reasignación</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Minimal Modal: 'Nueva Categoría' -->
+<div aria-modal="true" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-on-surface/30 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-200" id="modal-category" role="dialog">
+<div class="w-full max-w-lg bg-surface-container-lowest rounded-xl shadow-xl p-8 transform scale-[0.98] transition-transform duration-200 flex flex-col gap-6" id="modal-container">
+<!-- Modal Header -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant tracking-wider">Taxonomía Store Ops</span>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Crear Categoría</h2>
+</div>
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" id="btn-close-modal" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Reactive Form -->
+<form class="flex flex-col gap-5" id="create-category-form">
+<!-- Input: Nombre -->
+<div class="flex flex-col gap-1.5">
+<label class="font-body-sm text-body-sm text-on-surface font-medium" for="input-cat-name">
+            Nombre
+          </label>
+<input class="h-10 px-3.5 rounded bg-surface-bright text-on-surface font-body-md text-body-md shadow-sm focus:outline-none focus:ring-1 focus:ring-primary placeholder:text-outline-variant transition-all" id="input-cat-name" placeholder="ej. Chaquetas & Denim" required="" type="text"/>
+</div>
+<!-- Input: Slug (Auto-generated) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-body-sm text-body-sm text-on-surface font-medium" for="input-cat-slug">
+              Slug URL
+            </label>
+<span class="font-label-code text-label-code text-on-surface-variant">Generado automáticamente</span>
+</div>
+<div class="relative flex items-center">
+<span class="absolute left-3.5 font-label-code text-label-code text-outline-variant select-none">/</span>
+<input class="w-full h-10 pl-7 pr-3.5 rounded bg-surface-bright text-on-surface font-label-code text-label-code shadow-sm focus:outline-none focus:ring-1 focus:ring-primary placeholder:text-outline-variant transition-all" id="input-cat-slug" placeholder="chaquetas-denim" required="" type="text"/>
+</div>
+</div>
+<!-- Input: Descripción -->
+<div class="flex flex-col gap-1.5">
+<label class="font-body-sm text-body-sm text-on-surface font-medium" for="input-cat-desc">
+            Descripción
+          </label>
+<textarea class="p-3 rounded bg-surface-bright text-on-surface font-body-md text-body-md shadow-sm focus:outline-none focus:ring-1 focus:ring-primary placeholder:text-outline-variant resize-none transition-all" id="input-cat-desc" placeholder="Prendas de abrigo de invierno, acabados hidrófugos y patronaje amplio." rows="3"></textarea>
+</div>
+<!-- Scope & Visibility Switch -->
+<div class="p-3.5 rounded bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Publicación directa</span>
+<span class="font-label-code text-label-code text-on-surface-variant">Visible inmediatamente en Storefront v1.0</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Buttons -->
+<div class="flex items-center justify-end gap-3 pt-3">
+<button class="h-9 px-4 rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-colors" id="btn-cancel-modal" type="button">
+            Cancelar
+          </button>
+<button class="h-9 px-4 rounded bg-primary hover:bg-surface-variant text-on-primary hover:text-on-surface font-body-sm text-body-sm transition-all shadow-sm active:scale-[0.99] flex items-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[17px]">check</span>
+<span>Crear Categoría</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<!-- Dynamic Notification Pill (Interactive feedback) -->
+<div class="fixed bottom-6 right-8 bg-surface-container-highest text-on-surface px-4 py-2.5 rounded-lg shadow-lg flex items-center gap-2.5 transition-all transform translate-y-12 opacity-0 pointer-events-none z-50" id="toast-notification">
+<span class="material-symbols-outlined text-[18px] text-[#22C55E]" id="toast-icon">check_circle</span>
+<span class="font-body-sm text-body-sm" id="toast-message">Categoría guardada correctamente</span>
+</div>
+</div>
+<script>
+  (function () {
+    const modal = document.getElementById('modal-category');
+    const modalContainer = document.getElementById('modal-container');
+    const btnOpen = document.getElementById('btn-open-modal');
+    const btnClose = document.getElementById('btn-close-modal');
+    const btnCancel = document.getElementById('btn-cancel-modal');
+    const form = document.getElementById('create-category-form');
+    const inputName = document.getElementById('input-cat-name');
+    const inputSlug = document.getElementById('input-cat-slug');
+    const searchInput = document.getElementById('category-search');
+    const toast = document.getElementById('toast-notification');
+    const toastMessage = document.getElementById('toast-message');
+    const toastIcon = document.getElementById('toast-icon');
+
+    function openModal() {
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      modalContainer.classList.remove('scale-[0.98]');
+      modalContainer.classList.add('scale-100');
+      setTimeout(() => inputName.focus(), 50);
+    }
+
+    function closeModal() {
+      modal.classList.add('opacity-0', 'pointer-events-none');
+      modalContainer.classList.remove('scale-100');
+      modalContainer.classList.add('scale-[0.98]');
+    }
+
+    function showToast(message, isError = false) {
+      toastMessage.textContent = message;
+      toastIcon.textContent = isError ? 'info' : 'check_circle';
+      toastIcon.className = `material-symbols-outlined text-[18px] ${isError ? 'text-error' : 'text-[#22C55E]'}`;
+      toast.classList.remove('translate-y-12', 'opacity-0', 'pointer-events-none');
+      setTimeout(() => {
+        toast.classList.add('translate-y-12', 'opacity-0', 'pointer-events-none');
+      }, 3500);
+    }
+
+    btnOpen?.addEventListener('click', openModal);
+    btnClose?.addEventListener('click', closeModal);
+    btnCancel?.addEventListener('click', closeModal);
+
+    modal?.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    // Reactive Slug auto-generation (Vue 3 model emulation)
+    inputName?.addEventListener('input', (e) => {
+      const val = e.target.value;
+      const slugified = val
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '') // remove accents
+        .replace(/[^\w\s-]/g, '')        // remove invalid chars
+        .trim()
+        .replace(/\s+/g, '-');
+      inputSlug.value = slugified;
+    });
+
+    // Form submission
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = inputName.value.trim();
+      if (!name) return;
+      
+      closeModal();
+      showToast(`Categoría "${name}" creada exitosamente`);
+      form.reset();
+    });
+
+    // Filtering categories in real time
+    searchInput?.addEventListener('input', (e) => {
+      const query = e.target.value.toLowerCase().trim();
+      const items = document.querySelectorAll('.category-item');
+      items.forEach((item) => {
+        const name = item.getAttribute('data-name') || '';
+        if (name.includes(query)) {
+          item.style.display = '';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    });
+
+    // Safe deletion warning callback
+    window.triggerDeleteWarning = function (catName, count) {
+      showToast(`Bloqueado: "${catName}" tiene ${count} productos asignados. Reasigna el stock primero.`, true);
+    };
+
+    // Keyboard shortcut (Escape to close modal)
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('pointer-events-none')) {
+        closeModal();
+      }
+    });
+  })();
+</script></main></div></body></html>

@@ -12,7 +12,7 @@ Frontend SPA para la gestión de productos y categorías. Prueba técnica Full S
 
 ```bash
 # 1. Clonar el repositorio
-git clone <url-del-repo> vue-frontend
+git clone https://github.com/ryamunu/vue-laraveL.git vue-frontend
 cd vue-frontend
 
 # 2. Instalar dependencias

@@ -3,6 +3,7 @@ import { onMounted, computed } from 'vue'
 import { useProductStore } from '@/stores/productStore'
 import { useCategoryStore } from '@/stores/categoryStore'
 import LoadingSpinner from '@/components/LoadingSpinner.vue'
+const isDemo = import.meta.env.MODE === 'demo'
 
 const productStore = useProductStore()
 const categoryStore = useCategoryStore()
@@ -193,16 +194,16 @@ const inventoryValue = computed(() => {
         <div class="flex items-center gap-3">
           <div class="flex items-center gap-1.5 text-label-code">
             <span class="w-2 h-2 rounded-full bg-[#22C55E]"></span>
-            <span class="text-on-surface font-medium">Estado de API: 200 OK</span>
+            <span class="text-on-surface font-medium">{{ isDemo ? 'Simulador local activo' : 'Estado de API: 200 OK' }}</span>
           </div>
           <span class="text-outline-variant">•</span>
           <div class="flex items-center gap-1.5 text-label-code">
             <span class="material-symbols-outlined text-[14px]">visibility</span>
-            <span>Laravel Telescope activo</span>
+            <span>{{ isDemo ? 'Sin conexión al servidor' : 'Laravel Telescope activo' }}</span>
           </div>
         </div>
-        <a href="http://localhost:8000/api/documentation" target="_blank" class="text-label-code text-on-surface-variant hover:text-on-surface flex items-center gap-1.5 transition-colors">
-          <span>Swagger API Docs</span>
+        <a :href="isDemo ? 'https://github.com/ryamunu/backend-laraveL' : 'http://localhost:8000/api/documentation'" target="_blank" rel="noopener noreferrer" class="text-label-code text-on-surface-variant hover:text-on-surface flex items-center gap-1.5 transition-colors">
+          <span>{{ isDemo ? 'Código del backend' : 'Swagger API Docs' }}</span>
           <span class="px-1.5 py-0.5 rounded bg-surface-container text-[10px]">/api/docs</span>
           <span class="material-symbols-outlined text-[13px]">arrow_outward</span>
         </a>

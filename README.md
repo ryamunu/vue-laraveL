@@ -1,5 +1,13 @@
 # Overskull Frontend — Vue.js 3
 
+## Demo interactiva
+
+[Abrir demo en GitHub Pages](https://ryamunu.github.io/vue-laraveL/)
+
+La demo usa datos de ejemplo en el navegador. Permite explorar el panel y crear, editar o eliminar productos y categorías. Los cambios se guardan localmente y se pueden restablecer desde la propia demo. No se conecta a Laravel.
+
+Para generar la versión estática se ejecuta `npm run build:demo`. El resultado se guarda en `docs/` para publicarlo con GitHub Pages desde la rama principal.
+
 Frontend SPA para la gestión de productos y categorías. Prueba técnica Full Stack.
 
 ## Requisitos Previos

@@ -1,5 +1,6 @@
 import axios from 'axios'
 import type { AxiosInstance, AxiosError } from 'axios'
+import { createDemoAdapter } from './demoAdapter'
 
 const apiClient: AxiosInstance = axios.create({
   baseURL: 'http://localhost:8000/api',
@@ -9,6 +10,10 @@ const apiClient: AxiosInstance = axios.create({
   },
   timeout: 10000,
 })
+
+if (import.meta.env.MODE === 'demo') {
+  apiClient.defaults.adapter = createDemoAdapter()
+}
 
 // Interceptor de respuesta — manejo global de errores
 apiClient.interceptors.response.use(

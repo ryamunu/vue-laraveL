@@ -112,3 +112,33 @@
 .font-label-code {
   font-family: 'JetBrains Mono', monospace;
 }
+
+.demo-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 1rem 0;
+  padding: .75rem 1rem;
+  border: 1px solid #c8c5cb;
+  border-radius: .65rem;
+  background: #eeedff;
+  color: #292566;
+  font-size: .875rem;
+}
+.demo-notice button {
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .demo-layout aside { position: static; width: 100%; height: auto; padding: .75rem; }
+  .demo-layout aside > div:first-child { gap: .75rem; }
+  .demo-layout aside nav { flex-direction: row; flex-wrap: wrap; }
+  .demo-layout aside > div:last-child { display: none; }
+  .demo-layout > div { padding-left: 0; }
+  .demo-layout header { position: static; height: auto; min-height: 3rem; padding: .75rem; }
+  .demo-layout main { padding: .75rem; min-height: 70vh; }
+}
